@@ -24,7 +24,7 @@
       const b = box.getBoundingClientRect();
       if (r.right > b.right + 1 || r.left < b.left - 1) out.push(`CLIPPED ${name(el)} inside ${name(box)}`);
     }
-    if (['auto', 'scroll'].includes(cs.overflowX) && el.scrollWidth > el.clientWidth + 1 && !['PRE', 'TEXTAREA', 'SELECT', 'INPUT'].includes(el.tagName)) out.push(`SCROLLS SIDEWAYS ${name(el)} ${el.scrollWidth} > ${el.clientWidth}`);
+    if (['auto', 'scroll'].includes(cs.overflowX) && el.scrollWidth > el.clientWidth + 1 && !['PRE', 'CODE', 'TEXTAREA', 'SELECT', 'INPUT'].includes(el.tagName)) out.push(`SCROLLS SIDEWAYS ${name(el)} ${el.scrollWidth} > ${el.clientWidth}`);
     const textOnly = [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
     if (textOnly && !['INPUT', 'SELECT', 'TEXTAREA', 'PRE', 'CODE'].includes(el.tagName) && cs.textOverflow !== 'ellipsis' && cs.webkitLineClamp === 'none' && el.scrollWidth > el.clientWidth + 1 && cs.overflowX !== 'auto') {
       out.push(`TEXT OVERFLOWS ${name(el)} ${el.scrollWidth} > ${el.clientWidth}: "${el.textContent.trim().slice(0, 40)}"`);
