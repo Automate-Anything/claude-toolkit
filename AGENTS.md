@@ -119,6 +119,9 @@ Before doing work a skill covers, read that skill first. Highlights:
   `claude-subscription-one-click-setup`.
 - Stripe: `stripe-best-practices`, `stripe-docs`, `stripe-directory`,
   `stripe-projects`, `connect-recommend`, `upgrade-stripe`.
+- Design review: `design-critic` (a separate read-only agent that reviews the screens at five
+  sizes, taps every button, keeps the owner's brand, and re-reviews until it passes; bundled
+  `overflow-check.js`).
 - Design: `ui-ux-pro-max`, `apple-design`, `design-taste-frontend` (and its
   siblings `design-taste-frontend-v1`, `gpt-taste`, `high-end-visual-design`,
   `minimalist-ui`, `industrial-brutalist-ui`, `redesign-existing-projects`,
